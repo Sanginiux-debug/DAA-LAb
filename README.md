@@ -340,7 +340,7 @@ while True:
 
 ## Sample Output
 
-<img width="322" height="755" alt="image" src="https://github.com/user-attachments/assets/75c9bcec-9870-420e-9742-9fcbce2405c0" />
+<img alt="Program 1 sample output" src="outputs/program-01.svg" />
 
 
 
@@ -374,7 +374,7 @@ plt.show()
 ```
 
 ## Sample Output
-<img width="807" height="702" alt="image" src="https://github.com/user-attachments/assets/b53c2148-2ea4-4625-bc6b-8171c2ba3ca9" />
+<img alt="Program 2 sample output" src="outputs/program-02.svg" />
 
 
 [Back to Index](#index)
@@ -409,7 +409,7 @@ print("Execution time:", end - start, "seconds")
 ```
 
 ## Sample Output
-<img width="492" height="46" alt="image" src="https://github.com/user-attachments/assets/94afebbb-f652-4f51-b996-593817be0fd2" />
+<img alt="Program 3 sample output" src="outputs/program-03.svg" />
 
 
 [Back to Index](#index)
@@ -443,7 +443,7 @@ tracemalloc.stop()
 ```
 
 ## Sample Output
-<img width="345" height="46" alt="image" src="https://github.com/user-attachments/assets/ce40bbc9-067d-44c1-a1a4-18a3a11c2449" />
+<img alt="Program 4 sample output" src="outputs/program-04.svg" />
 
 
 
@@ -508,7 +508,7 @@ exponential(n)
 ```
 
 ## Sample Output
-<img width="310" height="127" alt="image" src="https://github.com/user-attachments/assets/266fcba2-f3bc-4b43-8980-a8dfda0d8846" />
+<img alt="Program 5 sample output" src="outputs/program-05.svg" />
 
 
 
@@ -539,7 +539,7 @@ else:
 ```
 
 ## Sample Output
-<img width="537" height="73" alt="image" src="https://github.com/user-attachments/assets/b8990fff-da45-4453-8b14-9daa8175e373" />
+<img alt="Program 6 sample output" src="outputs/program-06.svg" />
 
 
 
@@ -579,7 +579,7 @@ else:
 ```
 
 ## Sample Output
-<img width="576" height="77" alt="image" src="https://github.com/user-attachments/assets/bc7473af-fe09-448f-85f0-049fec706c99" />
+<img alt="Program 7 sample output" src="outputs/program-07.svg" />
 
 
 [Back to Index](#index)
@@ -608,7 +608,7 @@ print("Largest element:", largest)
 ```
 
 ## Sample Output
-<img width="533" height="47" alt="image" src="https://github.com/user-attachments/assets/be999c2a-52b7-4060-8f91-6874575a18d2" />
+<img alt="Program 8 sample output" src="outputs/program-08.svg" />
 
 
 
@@ -639,7 +639,7 @@ print("Smallest element:", smallest)
 ```
 
 ## Sample Output
-<img width="625" height="50" alt="image" src="https://github.com/user-attachments/assets/18c8c8c0-a420-41f9-9ea3-ba4054c7c44e" />
+<img alt="Program 9 sample output" src="outputs/program-09.svg" />
 
 
 
@@ -679,7 +679,7 @@ print("Descending order:", desc)
 ```
 
 ## Sample Output
-<img width="633" height="77" alt="image" src="https://github.com/user-attachments/assets/dc7caa62-0559-4364-9658-e0114c6b9513" />
+<img alt="Program 10 sample output" src="outputs/program-10.svg" />
 
 
 
@@ -716,7 +716,7 @@ print("Sorted array:", quick_sort(arr))
 ```
 
 ## Sample Output
-<img width="632" height="50" alt="image" src="https://github.com/user-attachments/assets/c99a92c8-ec16-4a35-ab84-e66064bf874d" />
+<img alt="Program 11 sample output" src="outputs/program-11.svg" />
 
 
 
@@ -764,7 +764,7 @@ print("Sorted array:", merge_sort(arr))
 ```
 
 ## Sample Output
-<img width="546" height="47" alt="image" src="https://github.com/user-attachments/assets/9dc0f95f-22f4-4fa8-9373-83380652708f" />
+<img alt="Program 12 sample output" src="outputs/program-12.svg" />
 
 
 
@@ -799,7 +799,7 @@ print("Sorted array:", arr)
 ```
 
 ## Sample Output
-<img width="546" height="60" alt="image" src="https://github.com/user-attachments/assets/d5aca296-2dec-4864-af59-bc96984513e1" />
+<img alt="Program 13 sample output" src="outputs/program-13.svg" />
 
 
 
@@ -848,7 +848,7 @@ print("Sorted array:", bucket_sort(arr))
 ```
 
 ## Sample Output
-<img width="773" height="51" alt="image" src="https://github.com/user-attachments/assets/65961b08-ab39-45bd-94dd-4e8367efb031" />
+<img alt="Program 14 sample output" src="outputs/program-14.svg" />
 
 
 
@@ -876,7 +876,7 @@ print("Updated array:", arr)
 ```
 
 ## Sample Output
-<img width="567" height="73" alt="image" src="https://github.com/user-attachments/assets/cb041de9-4df9-4203-9dcc-431ade94ecbd" />
+<img alt="Program 15 sample output" src="outputs/program-15.svg" />
 
 
 
@@ -906,7 +906,7 @@ else:
 ```
 
 ## Sample Output
-<img width="537" height="95" alt="image" src="https://github.com/user-attachments/assets/bb319982-9537-494c-ac4b-1894ca143268" />
+<img alt="Program 16 sample output" src="outputs/program-16.svg" />
 
 
 [Back to Index](#index)
@@ -936,7 +936,7 @@ else:
 ```
 
 ## Sample Output
-<img width="630" height="102" alt="image" src="https://github.com/user-attachments/assets/0a0294cb-0f18-4550-8da0-9c5faffdba67" />
+<img alt="Program 17 sample output" src="outputs/program-17.svg" />
 
 
 [Back to Index](#index)
@@ -965,7 +965,7 @@ else:
 ```
 
 ## Sample Output
-<img width="485" height="75" alt="image" src="https://github.com/user-attachments/assets/12d65db2-af5e-45da-8407-1bcdb859d02d" />
+<img alt="Program 18 sample output" src="outputs/program-18.svg" />
 
 
 [Back to Index](#index)
@@ -998,7 +998,7 @@ else:
 
 ## Sample Output
 
-<img width="802" height="40" alt="image" src="https://github.com/user-attachments/assets/4f106416-8e3b-4da7-af0d-d78bfadd9d56" />
+<img alt="Program 19 sample output" src="outputs/program-19.svg" />
 
 
 
@@ -1031,7 +1031,7 @@ else:
 ```
 
 ## Sample Output
-<img width="395" height="55" alt="image" src="https://github.com/user-attachments/assets/adf5a4a1-8da3-45cf-93f7-21e40ad20847" />
+<img alt="Program 20 sample output" src="outputs/program-20.svg" />
 
 
 
@@ -1066,7 +1066,7 @@ else:
 ```
 
 ## Sample Output
-<img width="400" height="60" alt="image" src="https://github.com/user-attachments/assets/8e1d1f53-6111-470f-8691-2b2d60d4bed0" />
+<img alt="Program 21 sample output" src="outputs/program-21.svg" />
 
 
 
@@ -1116,7 +1116,7 @@ g.display()
 
 ## Sample Output
 
-<img width="292" height="125" alt="image" src="https://github.com/user-attachments/assets/f92b9931-1d85-4352-900e-a4a50db53231" />
+<img alt="Program 22 sample output" src="outputs/program-22.svg" />
 
 
 
@@ -1152,7 +1152,7 @@ for vertex, edges in graph.items():
 
 ## Sample Output
 
-<img width="211" height="130" alt="image" src="https://github.com/user-attachments/assets/f3ef02a5-8e43-4fa4-94af-ba3bab0f3ab1" />
+<img alt="Program 23 sample output" src="outputs/program-23.svg" />
 
 
 
@@ -1197,7 +1197,7 @@ for vertex, edges in graph.items():
 ```
 
 ## Sample Output
-<img width="387" height="380" alt="image" src="https://github.com/user-attachments/assets/e3834fac-9dde-4f8e-8e0d-22ee8b89e71b" />
+<img alt="Program 24 sample output" src="outputs/program-24.svg" />
 
 
 [Back to Index](#index)
@@ -1246,7 +1246,7 @@ print()
 ```
 
 ## Sample Output
-<img width="202" height="51" alt="image" src="https://github.com/user-attachments/assets/2cbd0aa9-07b4-4242-b918-21b11a24e607" />
+<img alt="Program 25 sample output" src="outputs/program-25.svg" />
 
 
 
@@ -1289,7 +1289,7 @@ print()
 ```
 
 ## Sample Output
-<img width="208" height="50" alt="image" src="https://github.com/user-attachments/assets/0966fd0a-ad1c-48a6-b735-841155c1b75c" />
+<img alt="Program 26 sample output" src="outputs/program-26.svg" />
 
 
 
@@ -1350,7 +1350,7 @@ bellman_ford(vertices, edges, 'A')
 ```
 
 ## Sample Output
-<img width="360" height="122" alt="image" src="https://github.com/user-attachments/assets/ebaf5455-b470-4842-a9f4-188a85e6512a" />
+<img alt="Program 27 sample output" src="outputs/program-27.svg" />
 
 
 
@@ -1406,7 +1406,7 @@ dijkstra(graph, 'A')
 ```
 
 ## Sample Output
-<img width="370" height="126" alt="image" src="https://github.com/user-attachments/assets/8d06cc4e-0334-479e-af10-b023d5ee97a0" />
+<img alt="Program 28 sample output" src="outputs/program-28.svg" />
 
 
 
@@ -1458,7 +1458,7 @@ def analyze_complexity():
 analyze_complexity()
 ```
 
-<img width="612" height="453" alt="image" src="https://github.com/user-attachments/assets/6990aeb1-dc75-48f3-a4d5-f6ba31d81746" />
+<img alt="Program 29 sample output" src="outputs/program-29.svg" />
 
 
 
@@ -1547,7 +1547,7 @@ print("Dijkstra's Algorithm:", dijkstra(V, edges, source))
 print("Bellman-Ford Algorithm:",
       bellman_ford(V, edges, source))
 ```
-<img width="555" height="52" alt="image" src="https://github.com/user-attachments/assets/e16c6e67-34c8-4462-b349-888e21816c3f" />
+<img alt="Program 30 sample output" src="outputs/program-30.svg" />
 
 
 
@@ -1662,7 +1662,7 @@ for name, result in [
     print("Total MST weight:", total)
 ```
 
-<img width="790" height="165" alt="image" src="https://github.com/user-attachments/assets/1d098290-fc13-4997-baba-b3621c82062b" />
+<img alt="Program 31 sample output" src="outputs/program-31.svg" />
 
 
 [Back to Index](#index)
@@ -1730,7 +1730,7 @@ def prim_mst(graph, V):
 
 prim_mst(graph, V)
 ```
-<img width="440" height="161" alt="image" src="https://github.com/user-attachments/assets/35ea4bd7-39db-43fb-9ace-d62b8169baf2" />
+<img alt="Program 32 sample output" src="outputs/program-32.svg" />
 
 
 [Back to Index](#index)
@@ -1813,7 +1813,7 @@ def kruskal_mst(V, edges):
 
 kruskal_mst(V, edges)
 ```
-<img width="440" height="157" alt="image" src="https://github.com/user-attachments/assets/37392d0b-a732-4e5f-a908-588deae5e9eb" />
+<img alt="Program 33 sample output" src="outputs/program-33.svg" />
 
 
 [Back to Index](#index)
@@ -1884,7 +1884,7 @@ for u, v, weight in mst:
 
 print("Minimum Total Weight:", total_weight)
 ```
-<img width="376" height="147" alt="image" src="https://github.com/user-attachments/assets/1a216a18-f66b-4783-88c7-5142d0516f3d" />
+<img alt="Program 34 sample output" src="outputs/program-34.svg" />
 
 
 
@@ -1927,7 +1927,7 @@ print("Shortest Distance Matrix:")
 for row in dist:
     print(row)
 ```
-<img width="355" height="125" alt="image" src="https://github.com/user-attachments/assets/a5fbccf0-b1e1-42d2-ac5c-28d8a8cf85ab" />
+<img alt="Program 35 sample output" src="outputs/program-35.svg" />
 
 
 [Back to Index](#index)
@@ -1979,7 +1979,7 @@ for row in dist:
         for x in row
     ])
 ```
-<img width="623" height="277" alt="image" src="https://github.com/user-attachments/assets/5488b954-328e-4128-b38a-b763104539d8" />
+<img alt="Program 36 sample output" src="outputs/program-36.svg" />
 
 
 
@@ -2029,7 +2029,7 @@ else:
     print("Minimum distance:", int(dist[source][destination]))
 ```
 
-<img width="597" height="221" alt="image" src="https://github.com/user-attachments/assets/c5fd24fc-7b32-495d-8e02-fb3fa7dca14b" />
+<img alt="Program 37 sample output" src="outputs/program-37.svg" />
 
 
 [Back to Index](#index)
@@ -2094,7 +2094,7 @@ plt.show()
 
 ```
 
-<img width="810" height="435" alt="image" src="https://github.com/user-attachments/assets/c29d197c-d113-420f-b96a-c5e6dcc0b856" />
+<img alt="Program 38 sample output" src="outputs/program-38.svg" />
 
 
 [Back to Index](#index)
@@ -2158,7 +2158,7 @@ greedy_knapsack(weights, profits, capacity)
 
 ```
 
-<img width="456" height="155" alt="image" src="https://github.com/user-attachments/assets/1f505444-94ff-4fc6-b020-1badbedb92ff" />
+<img alt="Program 39 sample output" src="outputs/program-39.svg" />
 
 [Back to Index](#index)
 
@@ -2244,7 +2244,7 @@ fractional_knapsack(weights, profits, capacity)
 
 ```
 
-<img width="507" height="392" alt="image" src="https://github.com/user-attachments/assets/46d7ecfa-7797-4236-9eeb-9a1fd3565f59" />
+<img alt="Program 40 sample output" src="outputs/program-40.svg" />
 
 
 [Back to Index](#index)
